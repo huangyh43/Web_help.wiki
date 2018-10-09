@@ -5,6 +5,8 @@ Ubuntu环境下使用NW.js对web应用封装: https://blog.csdn.net/zy1360808984
 
 截图工具： https://blog.csdn.net/heroacool/article/details/70337668
 
+视频编辑软件：http://www.onlinedown.net/soft/636048.htm
+
 Interesting Robots：
 
 |—— https://www.robotnik.eu/manipulators-2/
