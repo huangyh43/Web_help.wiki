@@ -6,4 +6,8 @@ ZHwiki dump progress (WIKI Data): https://dumps.wikimedia.org/zhwiki/20180620/
 
 |———— https://github.com/zake7749/word2vec-tutorial
 
-分词工具： https://blog.csdn.net/qq_37879432/article/details/78574303?locationNum=7&fps=1
+分词工具： 
+
+|———— https://blog.csdn.net/sinat_26917383/article/details/77067515
+
+|———— stanford-corenlp： https://github.com/Lynten/stanford-corenlp
